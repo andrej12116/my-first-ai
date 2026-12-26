@@ -163,8 +163,13 @@ function sendMessage() {
 
   const bot = document.createElement("div");
   bot.className = "message bot";
-  bot.textContent = "I'm Nova AI! My AI connection is coming soon. 🚀";
-  messages.appendChild(bot);
+  bot.innerHTML = '<span class="typing">✦ Nova AI premýšľa...</span>';
+
+messages.appendChild(bot);
+
+setTimeout(() => {
+  bot.textContent = "Ahoj! Som Nova AI. Ako ti môžem pomôcť? ✦";
+}, 1500);
 
   input.value = "";
   window.scrollTo(0, document.body.scrollHeight);
